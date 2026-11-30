@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/AstravueOrg/astravue-mcp-server/releases/download/v1.0.2/mcp_launch.mp4">
-    <img src="assets/mcp_launch.gif" alt="Astravue MCP demo" width="720">
+    <img src="https://github.com/AstravueOrg/astravue-mcp-server/releases/download/v1.0.2/mcp_launch.gif" alt="Astravue MCP demo" width="720">
   </a>
   <br>
   <em>Click the image to download the full demo (with audio).</em>
