@@ -12,7 +12,7 @@
   <a href="https://vibehackers.io/mcp/astravue-mcp"><img src="https://img.shields.io/badge/Vibehackers-listed-111827?style=flat&labelColor=555" alt="Listed on Vibehackers"></a>
   <a href="https://mcpmarket.com/server/astravue"><img src="https://img.shields.io/badge/MCP%20Market-listed-0f766e?style=flat&labelColor=555" alt="Listed on MCP Market"></a>
   <a href="https://glama.ai/mcp/servers?query=astravue"><img src="https://img.shields.io/badge/Glama.ai-listed-0ea5e9?style=flat&labelColor=555" alt="Listed on Glama.ai"></a>
-  <a href="https://claude.ai/directory/astravue"><img src="https://img.shields.io/badge/Claude%20Connector-verified-d97757?style=flat&labelColor=555" alt="Verified Claude Connector"></a>
+  <a href="https://claude.ai/directory/astravue"><img src="https://img.shields.io/badge/Claude%20Connector-available-d97757?style=flat&labelColor=555" alt="Claude Connector"></a>
   <a href=".claude-plugin/marketplace.json"><img src="https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat&labelColor=555" alt="Claude Code plugin"></a>
 </p>
 
@@ -44,7 +44,7 @@ It's designed for project managers, developers, and teams who use AI-powered IDE
 
 Learn more at **[astravue.com/mcp-server](https://astravue.com/mcp-server/)**. Setup steps for each client are [below](#setup-instructions); full product documentation lives at **[docs.astravue.com](https://docs.astravue.com)**.
 
-Astravue is a verified and reviewed integration in the **[Claude Connectors Directory](https://claude.ai/directory/astravue)**.
+Astravue is available in the **[Claude Connectors Directory](https://claude.ai/directory/astravue)**.
 
 ---
 
@@ -83,7 +83,7 @@ You will be asked to sign in to Astravue in your browser the first time you conn
 
 ### Claude Connectors Directory (recommended)
 
-Astravue App is a verified connector across Claude.ai, Claude Desktop, Claude Mobile, Claude Code, and Cowork.
+Astravue App works as a connector in Claude.ai, Claude Desktop, Claude Mobile, Claude Code, and Cowork.
 
 1. In Claude.ai or Claude Desktop, go to **Customize → Connectors**.
 2. Click **+**, browse the Connectors Directory, and search for **Astravue App**.
@@ -96,11 +96,11 @@ When Claude Code is signed in with your Claude.ai subscription, the connector is
 
 ### Claude Code
 
-The Connectors Directory provides the verified MCP connection. For eight guided project-management workflows as well, install the Astravue plugin. A direct MCP connection remains available for API-key, Amazon Bedrock, Google Cloud and custom setups.
+The Connectors Directory provides the MCP connection. For eight guided project-management workflows as well, install the Astravue plugin. A direct MCP connection remains available for API-key, Amazon Bedrock, Google Cloud and custom setups.
 
 #### Option A — Install as a Claude Code plugin (recommended)
 
-The plugin bundles the MCP server with eight pre-built skills that automate common project management workflows. It is listed in Anthropic's community plugin marketplace.
+The plugin bundles the MCP server with eight pre-built skills that automate common project management workflows. It is also available from the `claude-community` plugin marketplace.
 
 Inside Claude Code, run:
 
